@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id" data-theme="mcesgui">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#111318" />
+    <script>
+      try {
+        if (localStorage.getItem('mc_esgui_ui_theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'mcesgui-light');
+          var mc = document.querySelector('meta[name="theme-color"]');
+          if (mc) mc.setAttribute('content', '#f6f4ef');
+        }
+      } catch (_) {}
+    </script>
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="robots" content="index, follow" />
+    <title>mc-esgui: Dashboard Ekonomi, Jobs & Quests Minecraft</title>
+    <meta name="description" content="Pantau katalog harga /shop, pekerjaan /jobs, misi harian, kalkulator arbitrase, riwayat transaksi, dan pemain online Minecraft dalam satu dashboard ringan." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="mc-esgui" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="mc-esgui: Dashboard Ekonomi, Jobs & Quests Minecraft" />
+    <meta property="og:description" content="Pantau katalog harga /shop, pekerjaan /jobs, misi harian, arbitrase, leaderboard, dan pemain online server Minecraft." />
+    <meta property="og:image" content="/icon-512.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta property="og:image:alt" content="mc-esgui icon" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="mc-esgui: Dashboard Ekonomi, Jobs & Quests Minecraft" />
+    <meta name="twitter:description" content="Pantau katalog harga /shop, pekerjaan /jobs, misi harian, arbitrase, leaderboard, dan pemain online server Minecraft." />
+    <meta name="twitter:image" content="/icon-512.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+  </head>
+  <body class="bg-[var(--ui-bg)] text-[var(--ui-text)] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

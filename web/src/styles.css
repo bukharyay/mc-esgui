@@ -1,0 +1,257 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "mcesgui";
+  default: true;
+  color-scheme: dark;
+  --color-base-100: #111318;
+  --color-base-200: #181c24;
+  --color-base-300: #222733;
+  --color-base-content: #e6eaf0;
+  --color-primary: #60b6f5;
+  --color-primary-content: #111318;
+  --color-secondary: #2a3140;
+  --color-secondary-content: #e6eaf0;
+  --color-accent: #60b6f5;
+  --color-accent-content: #111318;
+  --color-neutral: #181c24;
+  --color-neutral-content: #909bad;
+  --color-info: #60b6f5;
+  --color-info-content: #111318;
+  --color-success: #4ade80;
+  --color-success-content: #111318;
+  --color-warning: #facc15;
+  --color-warning-content: #111318;
+  --color-error: #f87171;
+  --color-error-content: #111318;
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@plugin "daisyui/theme" {
+  name: "mcesgui-light";
+  color-scheme: light;
+  --color-base-100: #f6f4ef;
+  --color-base-200: #fffdf9;
+  --color-base-300: #ece8df;
+  --color-base-content: #1e2024;
+  --color-primary: #0c68ad;
+  --color-primary-content: #ffffff;
+  --color-secondary: #e2ddd3;
+  --color-secondary-content: #1e2024;
+  --color-accent: #0c68ad;
+  --color-accent-content: #ffffff;
+  --color-neutral: #fffdf9;
+  --color-neutral-content: #5b616e;
+  --color-info: #0c68ad;
+  --color-info-content: #ffffff;
+  --color-success: #157347;
+  --color-success-content: #ffffff;
+  --color-warning: #8a5300;
+  --color-warning-content: #ffffff;
+  --color-error: #b42318;
+  --color-error-content: #ffffff;
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+:root,
+[data-theme="mcesgui"] {
+  --ui-bg: #111318;
+  --ui-surface: #181c24;
+  --ui-hover: #222733;
+  --ui-border: rgba(148, 163, 184, 0.14);
+  --ui-text: #e6eaf0;
+  --ui-muted: #909bad;
+  --ui-accent: #60b6f5;
+  --ui-on-accent: #111318;
+  --ui-green: #4ade80;
+  --ui-on-green: #111318;
+  --ui-red: #f87171;
+  --ui-on-red: #111318;
+  --ui-yellow: #facc15;
+  --ui-on-yellow: #111318;
+  --ui-backdrop: rgba(0, 0, 0, 0.5);
+  --ui-scrollbar: rgba(148, 163, 184, 0.22);
+  --ui-scrollbar-hover: rgba(148, 163, 184, 0.38);
+
+  --ui-radius-slot: 0.25rem;
+  --ui-radius-chip: 0.375rem;
+  --ui-radius-control: 0.5rem;
+  --ui-radius-surface: 0.75rem;
+  --ui-radius-sheet: 1rem;
+
+  --ui-topbar-h: 50px;
+  --ui-subbar-h: 44px;
+  --ui-head-h: 36px;
+  --ui-row-h: 40px;
+  --ui-cell-py: 8px;
+  --ui-cell-px: 12px;
+  --ui-font-table: 13px;
+  --ui-toolbar-py: 8px;
+}
+
+[data-theme="mcesgui-light"] {
+  --ui-bg: #f6f4ef;
+  --ui-surface: #fffdf9;
+  --ui-hover: #ece8df;
+  --ui-border: rgba(30, 32, 36, 0.12);
+  --ui-text: #1e2024;
+  --ui-muted: #5b616e;
+  --ui-accent: #0c68ad;
+  --ui-on-accent: #ffffff;
+  --ui-green: #157347;
+  --ui-on-green: #ffffff;
+  --ui-red: #b42318;
+  --ui-on-red: #ffffff;
+  --ui-yellow: #8a5300;
+  --ui-on-yellow: #ffffff;
+  --ui-backdrop: rgba(30, 32, 36, 0.38);
+  --ui-scrollbar: rgba(30, 32, 36, 0.18);
+  --ui-scrollbar-hover: rgba(30, 32, 36, 0.34);
+}
+
+[data-density="compact"] {
+  --ui-topbar-h: 48px;
+  --ui-subbar-h: 42px;
+  --ui-head-h: 32px;
+  --ui-row-h: 32px;
+  --ui-cell-py: 4px;
+  --ui-cell-px: 10px;
+  --ui-font-table: 12px;
+  --ui-toolbar-py: 6px;
+}
+
+[data-density="comfortable"] {
+  --ui-topbar-h: 54px;
+  --ui-subbar-h: 46px;
+  --ui-head-h: 36px;
+  --ui-row-h: 40px;
+  --ui-cell-py: 8px;
+  --ui-cell-px: 12px;
+  --ui-font-table: 13px;
+  --ui-toolbar-py: 8px;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    background-color: var(--ui-bg);
+    color: var(--ui-text);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--ui-accent) 24%, transparent);
+    color: var(--ui-text);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ui-accent);
+    outline-offset: -1px;
+  }
+
+  a[href]:not([aria-disabled="true"]),
+  button:not(:disabled):not([aria-disabled="true"]),
+  summary,
+  select:not(:disabled),
+  label[for],
+  label:has(> input[type="checkbox"]:not(:disabled)),
+  label:has(> input[type="radio"]:not(:disabled)),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  [role="switch"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  .btn,
+  .input,
+  .select,
+  .badge,
+  .alert {
+    box-shadow: none;
+  }
+}
+
+.input:focus-within {
+  outline: 2px solid var(--ui-accent);
+  outline-offset: -1px;
+  border-color: var(--ui-accent);
+}
+
+.num {
+  font-family: "JetBrains Mono", "Cascadia Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :where(thead th) {
+  background-color: var(--ui-surface);
+  border-bottom: 1px solid var(--ui-border);
+  color: var(--ui-muted);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.table :where(tbody tr) {
+  border-bottom: 1px solid var(--ui-border);
+}
+
+.table :where(tbody tr:hover) {
+  background-color: var(--ui-hover);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ui-scrollbar);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ui-scrollbar-hover);
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0.7;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sheet-enter {
+    animation: sheetSlideUp 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}

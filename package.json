@@ -1,0 +1,23 @@
+{
+  "name": "mc-esgui-tui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "offline": "node src/cli.js --offline",
+    "web": "node src/server.js",
+    "web:online": "node src/server.js --online",
+    "web:build": "npm --prefix web run build",
+    "admin:reset": "node src/auth/cli.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "ink": "^8.0.0",
+    "mineflayer": "^4.39.1",
+    "react": "^19.3.1"
+  }
+}

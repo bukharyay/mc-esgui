@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Oak Log -> 4 Oak Planks",
+    "inputs": [["oak_log", 1]],
+    "output": ["oak_planks", 4]
+  },
+  {
+    "name": "4 Oak Log -> 3 Oak Wood",
+    "inputs": [["oak_log", 4]],
+    "output": ["oak_wood", 3]
+  },
+  {
+    "name": "6 Oak Planks -> 4 Oak Stairs",
+    "inputs": [["oak_planks", 6]],
+    "output": ["oak_stairs", 4]
+  },
+  {
+    "name": "3 Oak Planks -> 6 Oak Slab",
+    "inputs": [["oak_planks", 3]],
+    "output": ["oak_slab", 6]
+  },
+  {
+    "name": "4 Oak Planks + 2 Stick(1 Plank) -> 3 Oak Fence",
+    "inputs": [["oak_planks", 5]],
+    "output": ["oak_fence", 3]
+  },
+  {
+    "name": "Sugar Cane -> Sugar",
+    "inputs": [["sugar_cane", 1]],
+    "output": ["sugar", 1]
+  },
+  {
+    "name": "2 Shulker Shell + Chest -> Shulker Box",
+    "inputs": [["shulker_shell", 2], ["chest", 1]],
+    "output": ["white_shulker_box", 1]
+  },
+  {
+    "name": "Nether Star + 3 Obsidian + 5 Glass -> Beacon",
+    "inputs": [["nether_star", 1], ["obsidian", 3], ["glass", 5]],
+    "output": ["beacon", 1]
+  },
+  {
+    "name": "8 Oak Planks -> Chest",
+    "inputs": [["oak_planks", 8]],
+    "output": ["chest", 1]
+  },
+  {
+    "name": "3 Wheat -> Bread",
+    "inputs": [["wheat", 3]],
+    "output": ["bread", 1]
+  },
+  {
+    "name": "9 Wheat -> Hay Block",
+    "inputs": [["wheat", 9]],
+    "output": ["hay_block", 1]
+  },
+  {
+    "name": "4 Sand -> Sandstone",
+    "inputs": [["sand", 4]],
+    "output": ["sandstone", 1]
+  },
+  {
+    "name": "6 Glass -> 16 Glass Pane",
+    "inputs": [["glass", 6]],
+    "output": ["glass_pane", 16]
+  },
+  {
+    "name": "4 Stone -> 4 Stone Bricks",
+    "inputs": [["stone", 4]],
+    "output": ["stone_bricks", 4]
+  },
+  {
+    "name": "Blaze Rod -> 2 Blaze Powder",
+    "inputs": [["blaze_rod", 1]],
+    "output": ["blaze_powder", 2]
+  },
+  {
+    "name": "Blaze Powder + Slime Ball -> Magma Cream",
+    "inputs": [["blaze_powder", 1], ["slime_ball", 1]],
+    "output": ["magma_cream", 1]
+  },
+  {
+    "name": "9 Slime Ball -> Slime Block",
+    "inputs": [["slime_ball", 9]],
+    "output": ["slime_block", 1]
+  },
+  {
+    "name": "4 Glowstone Dust -> Glowstone",
+    "inputs": [["glowstone_dust", 4]],
+    "output": ["glowstone", 1]
+  },
+  {
+    "name": "4 String -> White Wool",
+    "inputs": [["string", 4]],
+    "output": ["white_wool", 1]
+  },
+  {
+    "name": "9 Dried Kelp -> Dried Kelp Block",
+    "inputs": [["dried_kelp", 9]],
+    "output": ["dried_kelp_block", 1]
+  },
+  {
+    "name": "Bone -> 3 Bone Meal",
+    "inputs": [["bone", 1]],
+    "output": ["bone_meal", 3]
+  },
+  {
+    "name": "9 Melon Slice -> Melon",
+    "inputs": [["melon_slice", 9]],
+    "output": ["melon", 1]
+  },
+  {
+    "name": "Pumpkin + Sugar + Egg -> Pumpkin Pie",
+    "inputs": [["pumpkin", 1], ["sugar", 1], ["egg", 1]],
+    "output": ["pumpkin_pie", 1]
+  },
+  {
+    "name": "Blaze Powder + Ender Pearl -> Ender Eye",
+    "inputs": [["blaze_powder", 1], ["ender_pearl", 1]],
+    "output": ["ender_eye", 1]
+  }
+]
